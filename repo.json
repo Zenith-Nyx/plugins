@@ -1,0 +1,36 @@
+[
+  {
+    "Author": "Zen",
+    "Name": "Nightgrid GP",
+    "InternalName": "NightgridGP",
+    "AssemblyVersion": "5.4.3.0",
+    "Description": "A racing game in a window of its own: eighteen cars of our own on twelve tracks: four through the real Solution Nine, four through a neon city with loops, leaps and tubes, and four out into huge worlds, a jungle, a canyon, singing mountains and the bottom of the sea. With real driving or arcade and as much help as you like, six sets of spells, crashes, a garage full of parts and upgrades, your name on the plates and the tyres, side roads, tournaments over four or twelve races, a knockout of 32, and a race in which the city fights back. Open it with /nightgrid. While its window is in front, the keys and the controller drive the car; click anywhere else and they belong to your character again. In the garage your own character can become the driver, just as it stands in the game. Alone it runs only on this computer and sends nothing; only the page Multiplayer asks which of your friends' rooms are open. For a race with friends one of you opens a room and gives the others its code; the computers then talk directly to each other, and to a public message board only for finding each other. Friends you add see there, locked for everybody else, whether your room is open. They get a small copy of the driver you chose.",
+    "Punchline": "Race the Nightgrid through Solution Nine and out into four worlds.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/Zen-Cyan/plugins",
+    "Tags": [
+      "game",
+      "racing"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "AcceptsFeedback": false,
+    "Changelog": "The garage is new: the car stands free in the middle, round lamps on the left show what you can change, and the choices lie as cards over the menu at the bottom. Try everything on the car and press Buy when you like it. Options, multiplayer, pause, knockout and results have the same new look. Under Multiplayer you can open your own room right away. 5.4.3 is the same with the new address of this page.",
+    "IconUrl": "https://raw.githubusercontent.com/Zen-Cyan/plugins/main/NightgridGP/icon.png",
+    "ImageUrls": [
+      "https://raw.githubusercontent.com/Zen-Cyan/plugins/main/NightgridGP/list-garage.png",
+      "https://raw.githubusercontent.com/Zen-Cyan/plugins/main/NightgridGP/list-lobby.png",
+      "https://raw.githubusercontent.com/Zen-Cyan/plugins/main/NightgridGP/list-track.png"
+    ],
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadCount": 0,
+    "LastUpdate": "1798898808",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Zen-Cyan/plugins/main/NightgridGP/NightgridGP-5.4.3.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Zen-Cyan/plugins/main/NightgridGP/NightgridGP-5.4.3.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Zen-Cyan/plugins/main/NightgridGP/NightgridGP-5.4.3.zip"
+  }
+]
